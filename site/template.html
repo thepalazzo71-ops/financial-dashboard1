@@ -482,6 +482,9 @@
   <div class="modal wide">
     <h3>Biggest movers</h3>
     <p class="hint" id="moversHint"></p>
+    <div class="cheap-controls" style="display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;margin:0 0 10px;color:var(--ink-soft)">
+      <label>Show <select id="moversN"><option value="15">15</option><option value="30" selected>30</option><option value="50">50</option><option value="100">100</option><option value="200">200</option><option value="all">all</option></select> climbers and decliners each</label>
+    </div>
     <div id="moversContent"></div>
     <div class="actions">
       <button class="btn ghost" id="moversClose">Close</button>
@@ -1639,8 +1642,13 @@ function renderTop150Row(entry, direction) {
   `;
 }
 let expandedMoverTicker = null;
+function moversLimit() {
+  const el = document.getElementById('moversN');
+  const v = el ? el.value : '30';
+  return v === 'all' ? 100000 : parseInt(v, 10);
+}
 function renderMoversModalContent() {
-  const { climbers, decliners, prevKey } = biggestMovers();
+  const { climbers, decliners, prevKey } = biggestMovers(moversLimit());
   const hint = document.getElementById('moversHint');
   const content = document.getElementById('moversContent');
   if (!prevKey) {
@@ -2511,6 +2519,8 @@ function wireToolbar() {
     renderMoversModalContent();
   });
   document.getElementById('moversClose').addEventListener('click', () => moversBackdrop.classList.remove('open'));
+  const moversNSel = document.getElementById('moversN');
+  if (moversNSel) moversNSel.addEventListener('change', renderMoversModalContent);
   moversBackdrop.addEventListener('click', e => { if (e.target===moversBackdrop) moversBackdrop.classList.remove('open'); });
 
   const trackerBackdrop = document.getElementById('trackerModalBackdrop');
