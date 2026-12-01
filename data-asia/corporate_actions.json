@@ -1076,6 +1076,16 @@
    "terms": "100% of four companies acquired 2026-10-14; price undisclosed",
    "note": "US-based medical device regulatory/market research group; strengthens overseas expansion and adds consulting.",
    "source_url": "https://www.nihon-ma.co.jp/news/20261014_5187-8/"
+  },
+  {
+   "ticker": "TSE:8541",
+   "company": "The Ehime Bank, Ltd.",
+   "date": "2026-07-24",
+   "counterparty": "Iyogin Holdings (parent of Iyo Bank)",
+   "role": "target",
+   "terms": "Basic agreement of 24 Jul 2026 to combine via share exchange: final agreement and share-exchange contract planned Dec 2026, Ehime Bank EGM Feb 2027, effective 1 Apr 2027, delisting before that date; exchange ratio not yet set",
+   "note": "Pending merger (bank holding-company combination); not delisted as of 1 Dec 2026. Found during the Asia movers thesis round; dates are the companies' plans per press reports, verify on TSE/company disclosures.",
+   "source_url": "https://kumanichi.com/articles/2017387"
   }
  ],
  "spinoffs": [
