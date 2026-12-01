@@ -1086,6 +1086,16 @@
    "terms": "Basic agreement of 24 Jul 2026 to combine via share exchange: final agreement and share-exchange contract planned Dec 2026, Ehime Bank EGM Feb 2027, effective 1 Apr 2027, delisting before that date; exchange ratio not yet set",
    "note": "Pending merger (bank holding-company combination); not delisted as of 1 Dec 2026. Found during the Asia movers thesis round; dates are the companies' plans per press reports, verify on TSE/company disclosures.",
    "source_url": "https://kumanichi.com/articles/2017387"
+  },
+  {
+   "ticker": "TSE:9790",
+   "company": "Fukui Computer Holdings,Inc.",
+   "date": "2026-02-13",
+   "counterparty": "DAITEC Holding (47% holder)",
+   "role": "target",
+   "terms": "Absorption-type merger announced 13 Feb 2026, effective 1 Apr 2027 (post-merger name reported as D&F Group Co., Ltd.); listing status after the merger not confirmed",
+   "note": "Pending merger with its largest holder; no tender offer or delisting found as of 1 Dec 2026. Found during the Asia thesis gap round; verify on TSE/company disclosures.",
+   "source_url": "https://www.jpx.co.jp/"
   }
  ],
  "spinoffs": [

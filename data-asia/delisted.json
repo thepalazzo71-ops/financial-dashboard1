@@ -155,5 +155,13 @@
    "https://sateconomy.co.kr/news/view/1065577857920904",
    "https://www.insight.co.kr/news/564421"
   ]
+ },
+ "TSE:4800": {
+  "date": "2026-09-28",
+  "price": "Tender offer JPY 1,332 per share (MBO by Media Inc.)",
+  "reason": "Taken private: MBO tender offer by Media Inc. (29 May - 9 Jul 2026, successful, settled 22 Jul 2026), then a share consolidation squeezed out minorities; TSE designated the stock for delisting on 7 Sep 2026 and delisted it on 28 Sep 2026.",
+  "sources": [
+   "https://www.jpx.co.jp/news/1023/20260907-11.html"
+  ]
  }
 }
