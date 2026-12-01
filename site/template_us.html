@@ -1406,14 +1406,14 @@ function renderDetailPanel(row, rank) {
       <div class="detail-grid">
         <div>
           ${th ? `
-            <h4>Business description</h4><p>${th.business_description || '—'}</p>
-            <h4>Competitive position</h4><p>${th.competitive_position || '—'}</p>
+            <h4>Business description</h4><p>${mdLinksToHtml(th.business_description) || '—'}</p>
+            <h4>Competitive position</h4><p>${mdLinksToHtml(th.competitive_position) || '—'}</p>
             ${(th.main_shareholders || th.insider_ownership) ? `
               <h4>Shareholding</h4>
               ${th.main_shareholders ? `<p class="shareholding-row"><b>Main shareholders:</b> ${mdLinksToHtml(th.main_shareholders)}</p>` : ''}
               ${th.insider_ownership ? `<p class="shareholding-row"><b>Insider holdings:</b> ${mdLinksToHtml(th.insider_ownership)}</p>` : ''}
             ` : ''}
-            <h4>Red flags</h4><p class="flags">${th.red_flags || 'None noted.'}</p>
+            <h4>Red flags</h4><p class="flags">${mdLinksToHtml(th.red_flags) || 'None noted.'}</p>
           ` : `<p class="no-thesis">No qualitative research on file for this company yet — it was outside the original top-150 deep-dive.</p>`}
         </div>
         <div>

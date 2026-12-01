@@ -5,6 +5,10 @@
   .cpe-table > thead > tr > th { text-align: right; font-weight: 600; color: var(--ink-faint); font-size: 11px; text-transform: uppercase; letter-spacing: 0.03em; padding: 6px 6px; border-bottom: 1px solid var(--rule-strong); }
   .cpe-table > tbody > tr > td { padding: 6px 6px; border-bottom: 1px solid var(--rule); text-align: right; vertical-align: top; }
   .cpe-table > thead > tr > th.cpc-co, .cpe-table > tbody > tr > td.cpc-co { text-align: left; }
+  /* the global `thead th` rule makes headers sticky; the modal has 22px of padding, so pull the sticky header up to the very top
+     (otherwise rows peek out above it), and keep tables inside an expanded company detail from sticking too */
+  .cpe-table > thead > tr > th { top: -22px; box-shadow: 0 1px 0 var(--rule-strong); }
+  .cpe-table .detail thead th { position: static; box-shadow: none; }
   .cpe-table > thead > tr > th:nth-child(1), .cpe-table > tbody > tr > td.cpc-n { width: 34px; }
   .cpe-table > thead > tr > th:nth-child(n+3), .cpe-table > tbody > tr > td.cpc-v { width: 84px; }
   .cpe-table > tbody > tr > td .sub { color: var(--ink-faint); font-size: 11px; }
